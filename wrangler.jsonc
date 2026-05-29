@@ -6,11 +6,8 @@
 	"$schema": "node_modules/wrangler/config-schema.json",
 	"name": "adqwest-test",
 	"main": "src/index.ts",
+	"workers_dev": true,
 	"compatibility_date": "2026-05-29",
-	"assets": {
-		"binding": "ASSETS",
-		"directory": "./public"
-	},
 	"observability": {
 		"enabled": true
 	},
